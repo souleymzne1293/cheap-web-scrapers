@@ -1,6 +1,6 @@
 # Cheap Web Scrapers & Data Tools (no code)
 
-A curated list of **40 ready-to-use scrapers and data tools** that run on [Apify](https://apify.com/gosoul9). No code, no proxies to manage, pay only for results (most cost **$0.15 to $3 per 1,000 results**, and the Apify free plan covers small jobs).
+A curated list of **39 ready-to-use scrapers and data tools** that run on [Apify](https://apify.com/gosoul9). No code, no proxies to manage, pay only for results (most cost **$0.15 to $3 per 1,000 results**, and the Apify free plan covers small jobs).
 
 Each tool exports to **Excel, CSV, JSON or Google Sheets**, works with **Make, Zapier and n8n**, has an **API**, and can be used by **AI agents** through the Apify MCP server.
 
@@ -43,7 +43,6 @@ Each tool exports to **Excel, CSV, JSON or Google Sheets**, works with **Make, Z
 | Tool | What it does |
 |---|---|
 | [Shopify Store Scraper & Price Tracker](https://apify.com/gosoul9/shopify-store-scraper) | All products, prices, stock + price-drop tracking |
-| [App Store Reviews Scraper](https://apify.com/gosoul9/app-store-reviews-scraper) | Reviews and ratings of iPhone apps |
 | [Google Play Reviews Scraper](https://apify.com/gosoul9/google-play-reviews-scraper) | Reviews and ratings of Android apps |
 | [Google Play Reviews Analyzer](https://apify.com/gosoul9/google-play-reviews-analyzer) | Report per app: rating, % negative, top complaints, rating by version |
 | [VS Code Extensions Scraper](https://apify.com/gosoul9/vscode-extensions-scraper) | VS Code and Open VSX extensions with installs and ratings |
